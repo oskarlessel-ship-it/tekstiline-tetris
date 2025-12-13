@@ -44,18 +44,15 @@ def saab_panna(vali, px, py, kuju):
             x = px + dx
             y = py + dy
 
-            # väljaspool välja
             if x < 0 or x >= WIDTH or y < 0 or y >= HEIGHT:
                 return False
 
-            # ruut juba täidetud
             if vali[y][x] == "#":
                 return False
     return True
 
 
 def lukusta_kuju(vali, px, py, kuju):
-    """Paneme kuju väljale (tühik -> '#')."""
     for dy in range(len(kuju)):
         for dx in range(len(kuju[0])):
             if kuju[dy][dx] != 1:
@@ -76,13 +73,12 @@ def puhasta_tais_read(vali):
         else:
             uued_read.append(rida)
 
-    # lisame tühjad read üles
     while len(uued_read) < HEIGHT:
         uued_read.insert(0, [" " for _ in range(WIDTH)])
 
-    # kirjutame tagasi
     for i in range(HEIGHT):
         vali[i] = uued_read[i]
 
     return kustutatud
+
 
