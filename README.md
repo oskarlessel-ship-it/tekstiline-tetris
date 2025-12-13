@@ -1,6 +1,6 @@
 Tekstiline Tetris (2x2 ruuduga)
 
-See on lihtne tekstipõhine (konsoolirakendus) Tetrise-laadne mäng, mis on kirjutatud Pythonis.
+See on lihtne tekstipõhine (konsoolirakendus) Tetrise laadne mäng, mis on kirjutatud Pythonis.
 
 Projekti kirjeldus:
 
