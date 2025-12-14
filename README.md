@@ -1,4 +1,4 @@
-Tekstiline Tetris (2x2 ruuduga)
+Tekstiline Tetris
 
 See on lihtne tekstipõhine (konsoolirakendus) Tetrise laadne mäng, mis on kirjutatud Pythonis.
 
